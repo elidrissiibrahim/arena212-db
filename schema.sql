@@ -1,5 +1,5 @@
 DROP DATABASE IF EXISTS arena212;
-CREATE DATABASE arena212 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE arena212;
 USE arena212;
 
 CREATE TABLE jeux (
@@ -33,7 +33,7 @@ CREATE TABLE tournois (
 
 CREATE TABLE inscriptions (
     joueur_id        INT NOT NULL,
-    tournoi_id       INT NOT NULL,
+    tournoi_id       INT NOT NULL, 
     date_inscription DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     classement_final INT NULL,
     points_gagnes    INT NOT NULL DEFAULT 0,
